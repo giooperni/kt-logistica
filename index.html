@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3fbfd">
+  <meta name="description" content="Sito ufficiale di KT Logistica SRLS. Contatta l'azienda e scopri la collaborazione con GIG ALLARMI.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KT Logistica SRLS">
+  <meta property="og:description" content="Sito ufficiale di KT Logistica SRLS.">
+  <title>KT Logistica SRLS</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #151a1d;
+      --muted: #596a70;
+      --navy: #172b32;
+      --navy-soft: #176f86;
+      --orange: #35afd2;
+      --orange-light: #e6f7fb;
+      --paper: #fff;
+      --wash: #f3fbfd;
+      --line: #d7eaf0;
+      --radius: 22px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      position: relative;
+      isolation: isolate;
+      margin: 0;
+      color: var(--ink);
+      background: var(--wash);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    body::before {
+      position: fixed;
+      z-index: -1;
+      inset: 0;
+      pointer-events: none;
+      background: url("kt-lines.svg") center top / 820px 660px repeat;
+      content: "";
+      opacity: .42;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .site-header {
+      position: sticky;
+      z-index: 10;
+      top: 0;
+      border-bottom: 1px solid rgba(53, 175, 210, .22);
+      background: rgba(255, 255, 255, .74);
+      backdrop-filter: blur(14px);
+    }
+    .nav {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: inline-flex; align-items: center; text-decoration: none; }
+    .brand img { display: block; width: 218px; height: auto; }
+    .nav-links { display: flex; align-items: center; gap: 30px; }
+    .nav-links a {
+      color: var(--muted);
+      font-size: .88rem;
+      font-weight: 650;
+      text-decoration: none;
+      transition: color .18s ease;
+    }
+    .nav-links a:hover { color: var(--navy); }
+    .nav-links .nav-cta {
+      padding: 11px 17px;
+      border-radius: 999px;
+      color: white;
+      background: var(--navy);
+    }
+    .nav-links .nav-cta:hover { color: white; background: var(--navy-soft); }
+    .section { padding: 100px 0; }
+    .section-white { background: rgba(255, 255, 255, .43); }
+    .identity-grid {
+      display: grid;
+      grid-template-columns: 1fr .9fr;
+      align-items: center;
+      gap: 70px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      color: #167f9d;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      width: 24px;
+      height: 2px;
+      background: var(--orange);
+      content: "";
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1, h2, h3 { color: var(--navy); line-height: 1.12; }
+    h1 { max-width: 700px; margin-bottom: 22px; font-size: clamp(2.8rem, 5.2vw, 4.7rem); letter-spacing: -.055em; }
+    h2 { margin-bottom: 18px; font-size: clamp(2rem, 3.4vw, 3.1rem); letter-spacing: -.04em; }
+    .identity-copy p, .intro-copy p { max-width: 610px; margin-bottom: 28px; color: var(--muted); font-size: 1.07rem; }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 20px;
+      border: 0;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--navy);
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 750;
+      text-decoration: none;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--navy-soft); }
+    .button-light { color: var(--navy); background: #fff; }
+    .button-light:hover { color: var(--navy); background: #f3f5f7; }
+    .identity-art {
+      position: relative;
+      min-height: 410px;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+      padding: 36px;
+      border-radius: 30px;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 78% 20%, rgba(53, 175, 210, .42), transparent 0 13%, transparent 13.5%),
+        linear-gradient(145deg, rgba(232, 249, 252, .84), rgba(201, 238, 245, .84) 68%);
+      box-shadow: 0 28px 65px rgba(28, 112, 134, .12);
+    }
+    .identity-art::before, .identity-art::after {
+      position: absolute;
+      inset: 12% -15% auto 20%;
+      height: 210px;
+      border: 1px solid rgba(23, 111, 134, .18);
+      border-radius: 50%;
+      content: "";
+      transform: rotate(-25deg);
+    }
+    .identity-art::after {
+      inset: 24% -5% auto 8%;
+      height: 170px;
+      border-color: rgba(23, 111, 134, .13);
+      transform: rotate(-25deg);
+    }
+    .art-route {
+      position: absolute;
+      top: 36%;
+      left: 18%;
+      width: 64%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(23,111,134,.32), var(--orange));
+      transform: rotate(-27deg);
+    }
+    .art-route::before, .art-route::after {
+      position: absolute;
+      top: -5px;
+      width: 12px;
+      height: 12px;
+      border: 2px solid rgba(23,111,134,.7);
+      border-radius: 50%;
+      background: #fff;
+      content: "";
+    }
+    .art-route::before { left: 12%; }
+    .art-route::after { right: 4%; border-color: #fff; background: var(--orange); }
+    .art-label {
+      position: relative;
+      z-index: 1;
+      max-width: 310px;
+    }
+    .art-label span {
+      display: block;
+      margin-bottom: 8px;
+      color: #167f9d;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .art-label strong { display: block; font-size: 1.65rem; line-height: 1.25; }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 70px;
+      align-items: start;
+    }
+    .intro-copy p:last-child { margin-bottom: 0; }
+    .principles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 38px;
+    }
+    .principle {
+      min-height: 140px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, .72);
+    }
+    .principle-number { display: block; margin-bottom: 14px; color: var(--orange); font-size: .74rem; font-weight: 850; letter-spacing: .1em; }
+    .principle strong { color: var(--navy); font-size: 1rem; }
+    .partner-section { color: var(--ink); background: rgba(218, 244, 249, .52); }
+    .partner-grid {
+      display: grid;
+      grid-template-columns: 1fr .95fr;
+      align-items: center;
+      gap: 70px;
+    }
+    .partner-section h2 { color: var(--navy); }
+    .partner-section .eyebrow { color: #167f9d; }
+    .partner-section p { max-width: 590px; margin-bottom: 0; color: var(--muted); font-size: 1.04rem; }
+    .partner-card {
+      padding: 30px;
+      border: 1px solid rgba(53,175,210,.3);
+      border-radius: 24px;
+      background: rgba(255,255,255,.64);
+    }
+    .partner-card-label {
+      display: block;
+      margin-bottom: 23px;
+      color: var(--muted);
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .partner-lockup { display: grid; grid-template-columns: 1fr 30px 1fr; align-items: center; gap: 12px; }
+    .partner-brand {
+      min-height: 92px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 15px;
+      border-radius: 15px;
+      color: var(--navy);
+      background: #fff;
+      text-decoration: none;
+      transition: transform .18s ease;
+    }
+    a.partner-brand:hover { transform: translateY(-3px); }
+    .partner-brand strong { font-size: .98rem; letter-spacing: .035em; }
+    .partner-brand small { margin-top: 3px; color: var(--muted); font-size: .72rem; }
+    .partner-cross { color: #1687a3; font-size: 1.5rem; text-align: center; }
+    .partner-note { margin: 20px 0 22px !important; color: var(--muted) !important; font-size: .88rem !important; }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .8fr 1.2fr;
+      gap: 70px;
+    }
+    .contact-intro p { max-width: 380px; color: var(--muted); }
+    .contact-details { display: grid; gap: 14px; }
+    .contact-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 22px;
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: #fff;
+    }
+    .contact-icon {
+      width: 42px;
+      height: 42px;
+      flex: 0 0 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      color: #167f9d;
+      background: var(--orange-light);
+      font-size: 1rem;
+      font-weight: 850;
+    }
+    .contact-row strong { display: block; margin: 0 0 3px; color: var(--navy); font-size: .85rem; }
+    .contact-row a, .contact-row span.value { color: var(--muted); font-size: .94rem; text-decoration: none; overflow-wrap: anywhere; }
+    .contact-row a:hover { color: var(--navy); text-decoration: underline; }
+    footer { padding: 24px 0; color: var(--ink); background: rgba(220, 244, 248, .68); border-top: 1px solid var(--line); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .footer-inner p { margin: 0; font-size: .78rem; }
+    :focus-visible { outline: 3px solid #35afd2; outline-offset: 3px; }
+    @media (max-width: 850px) {
+      .section { padding: 76px 0; }
+      .identity-grid, .intro-grid, .partner-grid, .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .identity-art { min-height: 330px; }
+      .intro-grid { gap: 18px; }
+      .partner-grid { gap: 32px; }
+      .contact-grid { gap: 24px; }
+    }
+    @media (max-width: 560px) {
+      body::before { background-size: 520px 420px; opacity: .5; }
+      .wrap { width: min(100% - 34px, 1120px); }
+      .nav { min-height: 68px; gap: 12px; }
+      .brand img { width: 166px; }
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: .75rem; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .nav-links .nav-cta { padding: 9px 13px; }
+      .section { padding: 60px 0; }
+      h1 { font-size: clamp(2.65rem, 12vw, 3.55rem); }
+      .identity-copy p, .intro-copy p { font-size: 1rem; }
+      .identity-art { min-height: 280px; padding: 25px; border-radius: 23px; }
+      .principles { grid-template-columns: 1fr; gap: 10px; margin-top: 26px; }
+      .principle { min-height: auto; padding: 17px 19px; }
+      .principle-number { margin-bottom: 7px; }
+      .partner-card { padding: 22px 18px; }
+      .partner-lockup { grid-template-columns: 1fr 20px 1fr; gap: 7px; }
+      .partner-brand { min-height: 82px; padding: 11px; }
+      .partner-brand strong { font-size: .84rem; }
+      .partner-brand small { font-size: .66rem; }
+      .contact-row { padding: 17px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Navigazione principale">
+      <a class="brand" href="#inizio" aria-label="KT Logistica, torna all'inizio">
+        <img src="kt-logo.svg" alt="KT Logistica SRLS">
+      </a>
+      <div class="nav-links">
+        <a href="#identita">Identità</a>
+        <a href="#collaborazione">Collaborazione</a>
+        <a class="nav-cta" href="#contatti">Contattaci <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section section-white" id="inizio">
+      <div class="identity-grid wrap">
+        <div class="identity-copy">
+          <span class="eyebrow">KT Logistica SRLS</span>
+          <h1>La logistica, con una prospettiva in più.</h1>
+          <p>Ogni impresa ha esigenze diverse. KT Logistica SRLS mette al centro il dialogo per capire le necessità e valutare insieme il percorso più adatto.</p>
+          <a class="button" href="#contatti">Parliamone <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="identity-art" aria-label="Illustrazione astratta di un percorso logistico">
+          <span class="art-route" aria-hidden="true"></span>
+          <div class="art-label">
+            <span>KT Logistica SRLS</span>
+            <strong>Connessioni che fanno muovere le idee.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="identita">
+      <div class="intro-grid wrap">
+        <div>
+          <span class="eyebrow">Il nostro approccio</span>
+          <h2>Ascoltare, capire, organizzare.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>La logistica è fatta di esigenze concrete e di obiettivi da mettere a fuoco. Per questo il primo passo è un confronto chiaro: raccontaci di cosa hai bisogno e approfondiamo insieme la tua richiesta.</p>
+          <p>Per conoscere servizi, disponibilità e modalità operative, contatta direttamente KT Logistica SRLS.</p>
+          <div class="principles" aria-label="I principi del nostro approccio">
+            <div class="principle"><span class="principle-number">01 / ASCOLTO</span><strong>Partiamo dalla tua esigenza.</strong></div>
+            <div class="principle"><span class="principle-number">02 / CHIAREZZA</span><strong>Definiamo insieme i dettagli.</strong></div>
+            <div class="principle"><span class="principle-number">03 / DIALOGO</span><strong>Un contatto diretto, senza complicazioni.</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section partner-section" id="collaborazione">
+      <div class="partner-grid wrap">
+        <div>
+          <span class="eyebrow">Una collaborazione</span>
+          <h2>KT Logistica collabora con GIG ALLARMI.</h2>
+          <p>Due realtà con competenze complementari: KT Logistica SRLS e GIG ALLARMI. Per i sistemi di sicurezza, puoi approfondire direttamente sul sito del partner.</p>
+        </div>
+        <aside class="partner-card" aria-label="KT Logistica collabora con GIG ALLARMI">
+          <span class="partner-card-label">Competenze complementari</span>
+          <div class="partner-lockup">
+            <div class="partner-brand"><strong>KT LOGISTICA</strong><small>KT Logistica SRLS</small></div>
+            <span class="partner-cross" aria-hidden="true">×</span>
+            <a class="partner-brand" href="https://gigallarmi.it/" target="_blank" rel="noopener noreferrer" aria-label="Visita il sito di GIG ALLARMI">
+              <strong>GIG ALLARMI</strong><small>Sistemi di sicurezza</small>
+            </a>
+          </div>
+          <p class="partner-note">Scopri le soluzioni di sicurezza di GIG ALLARMI.</p>
+          <a class="button button-light" href="https://gigallarmi.it/" target="_blank" rel="noopener noreferrer">Visita GIG ALLARMI <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-white" id="contatti">
+      <div class="contact-grid wrap">
+        <div class="contact-intro">
+          <span class="eyebrow">Contatti</span>
+          <h2>Parliamo della tua esigenza.</h2>
+          <p>Per informazioni, richieste o approfondimenti, contatta KT Logistica SRLS.</p>
+          <a class="button" href="mailto:segreteria.ktlogistica@gmail.com?subject=Richiesta%20informazioni%20KT%20Logistica">Scrivi a KT Logistica <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="contact-details">
+          <div class="contact-row">
+            <span class="contact-icon" aria-hidden="true">@</span>
+            <div><strong>Email</strong><a href="mailto:segreteria.ktlogistica@gmail.com">segreteria.ktlogistica@gmail.com</a></div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon" aria-hidden="true">PEC</span>
+            <div><strong>PEC</strong><a href="mailto:20250728KTlogistica@legalmail.it">20250728KTlogistica@legalmail.it</a></div>
+          </div>
+          <div class="contact-row">
+            <span class="contact-icon" aria-hidden="true">ID</span>
+            <div><strong>Partita IVA</strong><span class="value">14314100968</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner wrap">
+      <p>KT Logistica SRLS</p>
+      <p>P. IVA 14314100968</p>
+    </div>
+  </footer>
+</body>
+</html>

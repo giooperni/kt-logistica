@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="96" viewBox="0 0 360 96" role="img" aria-labelledby="title">
+  <title id="title">KT logistica srls</title>
+  <g fill="none" stroke="#35afd2" stroke-width="1.5" opacity=".8">
+    <ellipse cx="44" cy="24" rx="52" ry="30" transform="rotate(43 44 24)"/>
+    <ellipse cx="22" cy="57" rx="57" ry="31" transform="rotate(-31 22 57)"/>
+    <ellipse cx="105" cy="70" rx="66" ry="35" transform="rotate(18 105 70)"/>
+    <ellipse cx="173" cy="40" rx="66" ry="35" transform="rotate(-20 173 40)"/>
+    <ellipse cx="246" cy="26" rx="57" ry="31" transform="rotate(32 246 26)"/>
+    <ellipse cx="300" cy="67" rx="60" ry="33" transform="rotate(-30 300 67)"/>
+    <ellipse cx="208" cy="82" rx="60" ry="30" transform="rotate(11 208 82)"/>
+  </g>
+  <g fill="#111">
+    <text x="67" y="57" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="400" letter-spacing="-2">KT</text>
+    <text x="155" y="57" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="-1">logistica</text>
+    <text x="238" y="57" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" letter-spacing="-1">srls</text>
+  </g>
+</svg>
